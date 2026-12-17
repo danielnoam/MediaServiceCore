@@ -189,6 +189,26 @@ class YouTubeContentService implements ContentService {
     }
 
     @Override
+    public com.liskovsoft.mediaserviceinterfaces.data.ChannelHeader getChannelHeader(String channelId) {
+        // No canonicalChannelId() here: it is a request for an "@handle", and this runs on the UI
+        // thread. ChannelHeaders matches a handle itself.
+        return getBrowseService2().getChannelHeader(channelId);
+    }
+
+    @Override
+    public Observable<List<com.liskovsoft.mediaserviceinterfaces.data.ChannelLink>> getChannelLinksObserve(String channelId) {
+        return RxHelper.fromCallable(() -> getBrowseService2().getChannelLinks(UtilsService.canonicalChannelId(channelId)));
+    }
+
+    @Override
+    public Observable<List<MediaGroup>> getChannelLiveSortingOptionsObserve(String channelId) {
+        return RxHelper.fromCallable(() -> {
+            checkSigned();
+            return getBrowseService2().getChannelLiveSortingOptions(channelId);
+        });
+    }
+
+    @Override
     public String getChannelIdFromMenu(com.liskovsoft.mediaserviceinterfaces.data.FeedbackEndpoint menu) {
         return com.liskovsoft.youtubeapi.panel.PanelService.INSTANCE.getChannelId(menu);
     }

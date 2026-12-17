@@ -27,6 +27,7 @@ internal object BrowseApiHelper {
     private const val CHANNEL_PLAYLISTS = "\"browseId\":\"%s\",\"params\":\"EglwbGF5bGlzdHPyBgQKAkIA\""
     private const val CHANNEL_RELEASES = "\"browseId\":\"%s\",\"params\":\"EghyZWxlYXNlc_IGBQoDsgEA\""
     private const val CHANNEL_COMMUNITY = "\"browseId\":\"%s\",\"params\":\"Egljb21tdW5pdHnyBgQKAkoA\""
+    private const val CHANNEL_SEARCH_TAB = "\"browseId\":\"%s\",\"params\":\"EgZzZWFyY2jyBgQKAloA\""
     private const val CHANNEL_SEARCH = "\"browseId\":\"%s\",\"params\":\"EgZzZWFyY2jyBgQKAloA\",\"query\":\"%s\""
     private const val KIDS_HOME = "\"browseId\":\"FEkids_home\""
     private const val KIDS_HOME_PARAMS = "\"browseId\":\"FEkids_home\",\"params\":\"%s\""
@@ -103,7 +104,15 @@ internal object BrowseApiHelper {
     }
 
     fun getChannelSearchQuery(client: AppClient, channelId: String, query: String): String {
-        return PostDataHelper.createQuery(client.browseTemplate, String.format(CHANNEL_SEARCH, channelId, query))
+        // NEWTUBE(channel-header): typed text goes into a JSON string; a quote or a backslash in it
+        // broke the request body.
+        val escaped = com.google.gson.Gson().toJson(query).let { it.substring(1, it.length - 1) }
+        return PostDataHelper.createQuery(client.browseTemplate, String.format(CHANNEL_SEARCH, channelId, escaped))
+    }
+
+    /** NEWTUBE(channel-header): the channel's Search tab with no query - the lightest page that carries the header. */
+    fun getChannelSearchTabQuery(client: AppClient, channelId: String): String {
+        return PostDataHelper.createQuery(client.browseTemplate, String.format(CHANNEL_SEARCH_TAB, channelId))
     }
 
     fun getKidsHomeQuery(): String {

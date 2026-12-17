@@ -1,0 +1,709 @@
+{
+ "header": {
+  "pageHeaderRenderer": {
+   "pageTitle": "Marques Brownlee",
+   "content": {
+    "pageHeaderViewModel": {
+     "title": {
+      "dynamicTextViewModel": {
+       "text": {
+        "content": "Marques Brownlee",
+        "styleRuns": [
+         {
+          "startIndex": 16,
+          "styleRunExtensions": {
+           "styleRunColorMapExtension": {
+            "colorMap": [
+             {
+              "key": "USER_INTERFACE_THEME_LIGHT",
+              "value": 4279440147
+             },
+             {
+              "key": "USER_INTERFACE_THEME_DARK",
+              "value": 4294967295
+             }
+            ]
+           }
+          }
+         }
+        ],
+        "attachmentRuns": [
+         {
+          "startIndex": 16,
+          "length": 0,
+          "element": {
+           "type": {
+            "imageType": {
+             "image": {
+              "sources": [
+               {
+                "clientResource": {
+                 "imageName": "CHECK_CIRCLE_FILLED"
+                },
+                "width": 24,
+                "height": 24
+               }
+              ]
+             }
+            }
+           },
+           "properties": {
+            "layoutProperties": {
+             "height": {
+              "value": 24,
+              "unit": "DIMENSION_UNIT_POINT"
+             },
+             "width": {
+              "value": 24,
+              "unit": "DIMENSION_UNIT_POINT"
+             },
+             "margin": {
+              "left": {
+               "value": 8,
+               "unit": "DIMENSION_UNIT_POINT"
+              }
+             }
+            }
+           }
+          },
+          "alignment": "ALIGNMENT_VERTICAL_CENTER"
+         }
+        ]
+       },
+       "maxLines": 2,
+       "rendererContext": {
+        "loggingContext": {
+         "loggingDirectives": {
+          "trackingParams": "CCMQj-QKIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+          "visibility": {
+           "types": "12"
+          }
+         }
+        },
+        "accessibilityContext": {
+         "label": "Marques Brownlee, Verified"
+        }
+       }
+      }
+     },
+     "image": {
+      "decoratedAvatarViewModel": {
+       "avatar": {
+        "avatarViewModel": {
+         "image": {
+          "sources": [
+           {
+            "url": "https://yt3.googleusercontent.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s72-c-k-c0x00ffffff-no-rj",
+            "width": 72,
+            "height": 72
+           },
+           {
+            "url": "https://yt3.googleusercontent.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s120-c-k-c0x00ffffff-no-rj",
+            "width": 120,
+            "height": 120
+           },
+           {
+            "url": "https://yt3.googleusercontent.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s160-c-k-c0x00ffffff-no-rj",
+            "width": 160,
+            "height": 160
+           }
+          ],
+          "processor": {
+           "borderImageProcessor": {
+            "circular": true
+           }
+          }
+         },
+         "avatarImageSize": "AVATAR_SIZE_XL",
+         "loggingDirectives": {
+          "trackingParams": "CCIQ6OENIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+          "visibility": {
+           "types": "12"
+          }
+         }
+        }
+       }
+      }
+     },
+     "metadata": {
+      "contentMetadataViewModel": {
+       "metadataRows": [
+        {
+         "metadataParts": [
+          {
+           "text": {
+            "content": "@mkbhd",
+            "styleRuns": [
+             {
+              "weightLabel": "FONT_WEIGHT_MEDIUM",
+              "styleRunExtensions": {
+               "styleRunColorMapExtension": {
+                "colorMap": [
+                 {
+                  "key": "USER_INTERFACE_THEME_DARK",
+                  "value": 4294967295
+                 },
+                 {
+                  "key": "USER_INTERFACE_THEME_LIGHT",
+                  "value": 4279440147
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           },
+           "enableTruncation": true
+          }
+         ]
+        },
+        {
+         "metadataParts": [
+          {
+           "text": {
+            "content": "21.5M subscribers"
+           },
+           "accessibilityLabel": "21.5 million subscribers"
+          },
+          {
+           "text": {
+            "content": "1.8K videos",
+            "styleRuns": [
+             {
+              "startIndex": 0,
+              "length": 11
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "delimiter": "•",
+       "rendererContext": {
+        "loggingContext": {
+         "loggingDirectives": {
+          "trackingParams": "CCEQ9eQKIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+          "visibility": {
+           "types": "12"
+          }
+         }
+        }
+       }
+      }
+     },
+     "actions": {
+      "flexibleActionsViewModel": {
+       "actionsRows": [
+        {
+         "actions": [
+          {
+           "buttonViewModel": {
+            "title": "Subscribe",
+            "onTap": {
+             "innertubeCommand": {
+              "clickTrackingParams": "CBIQot8KIhMIqpzUl-zamAMVvInRBB3PgQ3OygEEg3MBxw==",
+              "commandMetadata": {
+               "webCommandMetadata": {
+                "ignoreNavigation": true
+               }
+              },
+              "modalEndpoint": {
+               "modal": {
+                "modalWithTitleAndButtonRenderer": {
+                 "title": {
+                  "simpleText": "Want to subscribe to this channel?"
+                 },
+                 "content": {
+                  "simpleText": "Sign in to subscribe to this channel."
+                 },
+                 "button": {
+                  "buttonRenderer": {
+                   "style": "STYLE_MONO_FILLED",
+                   "size": "SIZE_DEFAULT",
+                   "isDisabled": false,
+                   "text": {
+                    "simpleText": "Sign in"
+                   },
+                   "navigationEndpoint": {
+                    "clickTrackingParams": "CCAQ_YYEIhMIqpzUl-zamAMVvInRBB3PgQ3OMglzdWJzY3JpYmXKAQSDcwHH",
+                    "commandMetadata": {
+                     "webCommandMetadata": {
+                      "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252F%2540mkbhd%252Fsearch%26continue_action%3DQVBBeU1hZ0h3eV9LUXBhWDNvQWtvbG1pRl9qYXxBTnNnTVlUNVFEeEktUFZ2dTk1dXRMX2R6LU5JUm9Zdl94Q0JXc1V0WndWUjhJRXdtUUFJam1IV0RKczdFU2NJeHdEZU5KQnlTTVF4Z2lyMW5uTDg1bTQyUlJpdktpa0tYaGNVNFZjbzNEX3BrRTVFMVlqRnIyQjJIcVdLZXBOa2NxTlQ3RDB2SHlhaC16cEVwLV82bHVzRkZmdjVWVkJkUzB3OC0xMmdqOFZoNW5ldVF5NVFNZE5mSm1n&hl=en&ec=66429",
+                      "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                      "rootVe": 83769
+                     }
+                    },
+                    "signInEndpoint": {
+                     "nextEndpoint": {
+                      "clickTrackingParams": "CCAQ_YYEIhMIqpzUl-zamAMVvInRBB3PgQ3OygEEg3MBxw==",
+                      "commandMetadata": {
+                       "webCommandMetadata": {
+                        "url": "/@mkbhd/search",
+                        "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                        "rootVe": 3611,
+                        "apiUrl": "/youtubei/v1/browse"
+                       }
+                      },
+                      "browseEndpoint": {
+                       "browseId": "UCBJycsmduvYEL83R_U4JriQ",
+                       "params": "EgZzZWFyY2g%3D",
+                       "canonicalBaseUrl": "/@mkbhd"
+                      }
+                     },
+                     "continueAction": "QVBBeU1hZ0h3eV9LUXBhWDNvQWtvbG1pRl9qYXxBTnNnTVlUNVFEeEktUFZ2dTk1dXRMX2R6LU5JUm9Zdl94Q0JXc1V0WndWUjhJRXdtUUFJam1IV0RKczdFU2NJeHdEZU5KQnlTTVF4Z2lyMW5uTDg1bTQyUlJpdktpa0tYaGNVNFZjbzNEX3BrRTVFMVlqRnIyQjJIcVdLZXBOa2NxTlQ3RDB2SHlhaC16cEVwLV82bHVzRkZmdjVWVkJkUzB3OC0xMmdqOFZoNW5ldVF5NVFNZE5mSm1n",
+                     "idamTag": "66429"
+                    }
+                   },
+                   "trackingParams": "CCAQ_YYEIhMIqpzUl-zamAMVvInRBB3PgQ3O"
+                  }
+                 }
+                }
+               }
+              }
+             }
+            },
+            "accessibilityText": "Subscribe",
+            "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+            "trackingParams": "CBIQot8KIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+            "isFullWidth": false,
+            "type": "BUTTON_VIEW_MODEL_TYPE_FILLED",
+            "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+            "state": "BUTTON_VIEW_MODEL_STATE_ACTIVE"
+           }
+          }
+         ]
+        }
+       ],
+       "justifyContent": "FLEXIBLE_ACTIONS_JUSTIFY_CONTENT_START",
+       "minimumRowHeight": 48,
+       "rendererContext": {
+        "loggingContext": {
+         "loggingDirectives": {
+          "trackingParams": "CBIQot8KIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+          "visibility": {
+           "types": "12"
+          },
+          "clientVeSpec": {
+           "uiType": 184974,
+           "veCounter": 780367979
+          }
+         }
+        }
+       }
+      }
+     },
+     "description": {
+      "descriptionPreviewViewModel": {
+       "description": {
+        "content": "MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality! "
+       },
+       "maxLines": 2,
+       "truncationText": {
+        "content": "...more",
+        "styleRuns": [
+         {
+          "startIndex": 0,
+          "length": 7,
+          "weight": 500
+         }
+        ]
+       },
+       "alwaysShowTruncationText": true,
+       "rendererContext": {
+        "loggingContext": {
+         "loggingDirectives": {
+          "trackingParams": "CBsQr_4KIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+          "visibility": {
+           "types": "12"
+          }
+         }
+        },
+        "accessibilityContext": {
+         "label": "Description. MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Elec...tap for more."
+        },
+        "commandContext": {
+         "onTap": {
+          "innertubeCommand": {
+           "clickTrackingParams": "CBsQr_4KIhMIqpzUl-zamAMVvInRBB3PgQ3OygEEg3MBxw==",
+           "showEngagementPanelEndpoint": {
+            "engagementPanel": {
+             "engagementPanelSectionListRenderer": {
+              "header": {
+               "engagementPanelTitleHeaderRenderer": {
+                "title": {
+                 "simpleText": "Marques Brownlee"
+                },
+                "visibilityButton": {
+                 "buttonRenderer": {
+                  "style": "STYLE_DEFAULT",
+                  "size": "SIZE_DEFAULT",
+                  "isDisabled": false,
+                  "icon": {
+                   "iconType": "CLOSE"
+                  },
+                  "accessibility": {
+                   "label": "Close"
+                  },
+                  "trackingParams": "CB8Q8FsiEwiqnNSX7NqYAxW8idEEHc-BDc4=",
+                  "accessibilityData": {
+                   "accessibilityData": {
+                    "label": "Close"
+                   }
+                  },
+                  "command": {
+                   "clickTrackingParams": "CB8Q8FsiEwiqnNSX7NqYAxW8idEEHc-BDc7KAQSDcwHH",
+                   "changeEngagementPanelVisibilityAction": {
+                    "targetId": "6b356ed4-0000-21cf-a2a4-d4f547fd539c",
+                    "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+                   }
+                  }
+                 }
+                },
+                "trackingParams": "CBwQ040EIhMIqpzUl-zamAMVvInRBB3PgQ3O"
+               }
+              },
+              "content": {
+               "sectionListRenderer": {
+                "contents": [
+                 {
+                  "itemSectionRenderer": {
+                   "contents": [
+                    {
+                     "continuationItemRenderer": {
+                      "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+                      "continuationEndpoint": {
+                       "clickTrackingParams": "CB4Quy8YACITCKqc1Jfs2pgDFbyJ0QQdz4ENzsoBBINzAcc=",
+                       "commandMetadata": {
+                        "webCommandMetadata": {
+                         "sendPost": true,
+                         "apiUrl": "/youtubei/v1/browse"
+                        }
+                       },
+                       "continuationCommand": {
+                        "token": "4qmFsgJgEhhVQ0JKeWNzbWR1dllFTDgzUl9VNEpyaVEaRDhnWXJHaW1hQVNZS0pEWmlNelUyWldRMUxUQXdNREF0TWpGalppMWhNbUUwTFdRMFpqVTBOMlprTlRNNVl3JTNEJTNE",
+                        "request": "CONTINUATION_REQUEST_TYPE_BROWSE"
+                       }
+                      }
+                     }
+                    }
+                   ],
+                   "trackingParams": "CB4Quy8YACITCKqc1Jfs2pgDFbyJ0QQdz4ENzg==",
+                   "sectionIdentifier": "6b356ed5-0000-21cf-a2a4-d4f547fd539c",
+                   "targetId": "6b356ed5-0000-21cf-a2a4-d4f547fd539c"
+                  }
+                 }
+                ],
+                "trackingParams": "CB0Qui8iEwiqnNSX7NqYAxW8idEEHc-BDc4=",
+                "scrollPaneStyle": {
+                 "scrollable": true
+                }
+               }
+              },
+              "targetId": "6b356ed4-0000-21cf-a2a4-d4f547fd539c",
+              "identifier": {
+               "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+               "tag": "6b356ed4-0000-21cf-a2a4-d4f547fd539c"
+              }
+             }
+            },
+            "identifier": {
+             "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+             "tag": "6b356ed4-0000-21cf-a2a4-d4f547fd539c"
+            },
+            "engagementPanelPresentationConfigs": {
+             "engagementPanelPopupPresentationConfig": {
+              "popupType": "PANEL_POPUP_TYPE_DIALOG"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "attribution": {
+      "attributionViewModel": {
+       "text": {
+        "content": " X",
+        "commandRuns": [
+         {
+          "startIndex": 0,
+          "length": 2,
+          "onTap": {
+           "innertubeCommand": {
+            "clickTrackingParams": "CBoQmokLGAIiEwiqnNSX7NqYAxW8idEEHc-BDc7KAQSDcwHH",
+            "commandMetadata": {
+             "webCommandMetadata": {
+              "url": "https://www.youtube.com/redirect?event=channel_header&redir_token=QVBBeU1hZ3VPYTFoMWItUm51OW5vUWdnMXJ5b3xBTnNnTVlSRlVKT0pnUVRXV2tYYXFLVzgtaU5CNjVDRWNFN1Qza3paeTBBazF2UzZrQUlVbzFrX0d1YnBiOU5sdS1tRnFSSF9aRjBfbV9JazNDRk9NSDJPRnlMcUJzUFprU2I4&q=http%3A%2F%2Ftwitter.com%2FMKBHD",
+              "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+              "rootVe": 83769
+             }
+            },
+            "urlEndpoint": {
+             "url": "https://www.youtube.com/redirect?event=channel_header&redir_token=QVBBeU1hZ3VPYTFoMWItUm51OW5vUWdnMXJ5b3xBTnNnTVlSRlVKT0pnUVRXV2tYYXFLVzgtaU5CNjVDRWNFN1Qza3paeTBBazF2UzZrQUlVbzFrX0d1YnBiOU5sdS1tRnFSSF9aRjBfbV9JazNDRk9NSDJPRnlMcUJzUFprU2I4&q=http%3A%2F%2Ftwitter.com%2FMKBHD",
+             "target": "TARGET_NEW_WINDOW"
+            }
+           }
+          },
+          "loggingDirectives": {
+           "trackingParams": "CBoQmokLGAIiEwiqnNSX7NqYAxW8idEEHc-BDc4=",
+           "visibility": {
+            "types": "12"
+           }
+          }
+         }
+        ],
+        "styleRuns": [
+         {
+          "weightLabel": "FONT_WEIGHT_NORMAL",
+          "styleRunExtensions": {
+           "styleRunColorMapExtension": {
+            "colorMap": [
+             {
+              "key": "USER_INTERFACE_THEME_DARK",
+              "value": 4282296063
+             },
+             {
+              "key": "USER_INTERFACE_THEME_LIGHT",
+              "value": 4278607828
+             }
+            ]
+           }
+          }
+         }
+        ],
+        "attachmentRuns": [
+         {
+          "startIndex": 0,
+          "length": 0,
+          "element": {
+           "type": {
+            "imageType": {
+             "image": {
+              "sources": [
+               {
+                "customImageSource": {
+                 "youtubeIconSource": {
+                  "clientResource": {
+                   "icon": "YTICON_OUTLINE_LINK_S24"
+                  }
+                 }
+                }
+               }
+              ]
+             }
+            }
+           },
+           "properties": {
+            "layoutProperties": {
+             "height": {
+              "value": 14,
+              "unit": "DIMENSION_UNIT_POINT"
+             },
+             "width": {
+              "value": 14,
+              "unit": "DIMENSION_UNIT_POINT"
+             }
+            }
+           }
+          },
+          "alignment": "ALIGNMENT_VERTICAL_CENTER"
+         }
+        ]
+       },
+       "suffix": {
+        "content": "and 4 more links",
+        "commandRuns": [
+         {
+          "startIndex": 0,
+          "length": 16,
+          "onTap": {
+           "innertubeCommand": {
+            "clickTrackingParams": "CBUQmIkLGAAiEwiqnNSX7NqYAxW8idEEHc-BDc7KAQSDcwHH",
+            "showEngagementPanelEndpoint": {
+             "engagementPanel": {
+              "engagementPanelSectionListRenderer": {
+               "header": {
+                "engagementPanelTitleHeaderRenderer": {
+                 "title": {
+                  "simpleText": "Marques Brownlee"
+                 },
+                 "visibilityButton": {
+                  "buttonRenderer": {
+                   "style": "STYLE_DEFAULT",
+                   "size": "SIZE_DEFAULT",
+                   "isDisabled": false,
+                   "icon": {
+                    "iconType": "CLOSE"
+                   },
+                   "accessibility": {
+                    "label": "Close"
+                   },
+                   "trackingParams": "CBkQ8FsiEwiqnNSX7NqYAxW8idEEHc-BDc4=",
+                   "accessibilityData": {
+                    "accessibilityData": {
+                     "label": "Close"
+                    }
+                   },
+                   "command": {
+                    "clickTrackingParams": "CBkQ8FsiEwiqnNSX7NqYAxW8idEEHc-BDc7KAQSDcwHH",
+                    "changeEngagementPanelVisibilityAction": {
+                     "targetId": "6b356ed6-0000-21cf-a2a4-d4f547fd539c",
+                     "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+                    }
+                   }
+                  }
+                 },
+                 "trackingParams": "CBYQ040EIhMIqpzUl-zamAMVvInRBB3PgQ3O"
+                }
+               },
+               "content": {
+                "sectionListRenderer": {
+                 "contents": [
+                  {
+                   "itemSectionRenderer": {
+                    "contents": [
+                     {
+                      "continuationItemRenderer": {
+                       "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+                       "continuationEndpoint": {
+                        "clickTrackingParams": "CBgQuy8YACITCKqc1Jfs2pgDFbyJ0QQdz4ENzsoBBINzAcc=",
+                        "commandMetadata": {
+                         "webCommandMetadata": {
+                          "sendPost": true,
+                          "apiUrl": "/youtubei/v1/browse"
+                         }
+                        },
+                        "continuationCommand": {
+                         "token": "4qmFsgJgEhhVQ0JKeWNzbWR1dllFTDgzUl9VNEpyaVEaRDhnWXJHaW1hQVNZS0pEWmlNelUyWldRM0xUQXdNREF0TWpGalppMWhNbUUwTFdRMFpqVTBOMlprTlRNNVl3JTNEJTNE",
+                         "request": "CONTINUATION_REQUEST_TYPE_BROWSE"
+                        }
+                       }
+                      }
+                     }
+                    ],
+                    "trackingParams": "CBgQuy8YACITCKqc1Jfs2pgDFbyJ0QQdz4ENzg==",
+                    "sectionIdentifier": "6b356ed7-0000-21cf-a2a4-d4f547fd539c",
+                    "targetId": "6b356ed7-0000-21cf-a2a4-d4f547fd539c"
+                   }
+                  }
+                 ],
+                 "trackingParams": "CBcQui8iEwiqnNSX7NqYAxW8idEEHc-BDc4=",
+                 "scrollPaneStyle": {
+                  "scrollable": true
+                 }
+                }
+               },
+               "targetId": "6b356ed6-0000-21cf-a2a4-d4f547fd539c",
+               "identifier": {
+                "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+                "tag": "6b356ed6-0000-21cf-a2a4-d4f547fd539c"
+               }
+              }
+             },
+             "identifier": {
+              "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+              "tag": "6b356ed6-0000-21cf-a2a4-d4f547fd539c"
+             },
+             "engagementPanelPresentationConfigs": {
+              "engagementPanelPopupPresentationConfig": {
+               "popupType": "PANEL_POPUP_TYPE_DIALOG"
+              }
+             }
+            }
+           }
+          },
+          "loggingDirectives": {
+           "trackingParams": "CBUQmIkLGAAiEwiqnNSX7NqYAxW8idEEHc-BDc4=",
+           "visibility": {
+            "types": "12"
+           }
+          }
+         }
+        ],
+        "styleRuns": [
+         {
+          "fontName": "",
+          "fontSize": 0,
+          "weightLabel": "FONT_WEIGHT_MEDIUM"
+         }
+        ]
+       },
+       "rendererContext": {
+        "loggingContext": {
+         "loggingDirectives": {
+          "trackingParams": "CBQQjaULIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+          "visibility": {
+           "types": "12"
+          }
+         }
+        }
+       }
+      }
+     },
+     "banner": {
+      "imageBannerViewModel": {
+       "image": {
+        "sources": [
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w1060-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 1060,
+          "height": 175
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 1138,
+          "height": 188
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 1707,
+          "height": 283
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w2120-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 2120,
+          "height": 351
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w2276-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 2276,
+          "height": 377
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 2560,
+          "height": 424
+         }
+        ]
+       },
+       "style": "IMAGE_BANNER_STYLE_INSET",
+       "rendererContext": {
+        "loggingContext": {
+         "loggingDirectives": {
+          "trackingParams": "CBMQnfILIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+          "visibility": {
+           "types": "12"
+          }
+         }
+        }
+       }
+      }
+     },
+     "rendererContext": {
+      "loggingContext": {
+       "loggingDirectives": {
+        "trackingParams": "CBIQot8KIhMIqpzUl-zamAMVvInRBB3PgQ3O",
+        "visibility": {
+         "types": "12"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

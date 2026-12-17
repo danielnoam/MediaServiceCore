@@ -422,16 +422,22 @@ internal open class BrowseService2 {
         return getChannelSortingOptionsWeb(channelId)
     }
 
+    /** NEWTUBE(channel-header): the Live tab's Latest, Popular, Oldest. */
+    fun getChannelLiveSortingOptions(channelId: String?): List<MediaGroup?>? {
+        return getChannelSortingOptionsWeb(channelId, live = true)
+    }
+
     /**
      * Latest, Popular, Oldest
      */
-    private fun getChannelSortingOptionsWeb(channelId: String?, auth: Boolean = false): List<MediaGroup?>? {
+    private fun getChannelSortingOptionsWeb(channelId: String?, auth: Boolean = false, live: Boolean = false): List<MediaGroup?>? {
         if (channelId == null) {
             return null
         }
 
         val options = MediaGroupOptions.create(MediaGroup.TYPE_CHANNEL_UPLOADS)
-        val videos = mBrowseApi.getBrowseResult(BrowseApiHelper.getChannelVideosQuery(AppClient.WEB, channelId))
+        val videos = mBrowseApi.getBrowseResult(if (live) BrowseApiHelper.getChannelLiveQuery(AppClient.WEB, channelId)
+            else BrowseApiHelper.getChannelVideosQuery(AppClient.WEB, channelId))
 
         return RetrofitHelper.get(videos, auth)?.let {
             it.getChips()?.mapNotNull { if (it != null) ChipMediaGroup(it, options) else null }
@@ -495,7 +501,47 @@ internal open class BrowseService2 {
             return null
         }
 
-        return getBrowseRowsTV({ BrowseApiHelper.getChannelQuery(it, channelId, params) }, MediaGroup.TYPE_CHANNEL, MediaGroup.TYPE_CHANNEL_UPLOADS)
+        // NEWTUBE(channel-header): a load that falls back to WEB (no TV answer) must not leave an
+        // older header (and its subscribed state) behind.
+        ChannelHeaders.put(channelId, null)
+
+        return getBrowseRowsTV({ BrowseApiHelper.getChannelQuery(it, channelId, params) }, MediaGroup.TYPE_CHANNEL, MediaGroup.TYPE_CHANNEL_UPLOADS) {
+            ChannelHeaders.put(channelId, it.getChannelHeader()?.toData(channelId))
+        }
+    }
+
+    /** NEWTUBE(channel-header): see [ChannelHeaders]. */
+    open fun getChannelHeader(channelId: String?): com.liskovsoft.mediaserviceinterfaces.data.ChannelHeader? =
+        ChannelHeaders.get(channelId)
+
+    /**
+     * NEWTUBE(channel-header): the About panel's links (see [ChannelLinksParser]). Anonymous, like
+     * [getChannelAvatarUrl]: the TV token belongs to another client, and a lookup is not something
+     * to tie to the account. Empty when the channel lists none; throws when a request fails.
+     */
+    open fun getChannelLinks(channelId: String?): List<com.liskovsoft.mediaserviceinterfaces.data.ChannelLink> {
+        if (channelId == null) {
+            return emptyList()
+        }
+
+        val tab = executeAnonymous(mBrowseApi.getBrowseResultJson(BrowseApiHelper.getChannelSearchTabQuery(AppClient.WEB, channelId)))
+        val token = ChannelLinksParser.findAboutToken(tab) ?: return emptyList()
+        val about = executeAnonymous(mBrowseApi.getBrowseResultJson(BrowseApiHelper.getContinuationQuery(AppClient.WEB, token)))
+
+        return ChannelLinksParser.parseLinks(about)
+    }
+
+    private fun executeAnonymous(call: retrofit2.Call<com.google.gson.JsonObject?>): com.google.gson.JsonObject? {
+        RetrofitOkHttpHelper.addAuthSkip(call.request())
+        val response = try {
+            call.execute()
+        } catch (e: java.io.IOException) {
+            throw IllegalStateException(e)
+        }
+        if (!response.isSuccessful) {
+            throw IllegalStateException("channel links HTTP ${response.code()}")
+        }
+        return response.body()
     }
 
     /**
@@ -619,12 +665,14 @@ internal open class BrowseService2 {
         }
     }
 
-    private fun getBrowseRowsTV(query: (AppClient) -> String, sectionType: Int, gridType: Int = MediaGroup.TYPE_UNDEFINED): Pair<List<MediaGroup?>?, String?>? {
+    private fun getBrowseRowsTV(query: (AppClient) -> String, sectionType: Int, gridType: Int = MediaGroup.TYPE_UNDEFINED,
+                                onResult: ((BrowseResultTV) -> Unit)? = null): Pair<List<MediaGroup?>?, String?>? {
         val rowsOptions = MediaGroupOptions.create(sectionType)
         val gridOptions = MediaGroupOptions.create(gridType)
         val browseResult = mBrowseApi.getBrowseResultTV(query(rowsOptions.clientTV))
 
         return RetrofitHelper.get(browseResult)?.let {
+            onResult?.invoke(it)
             val result = mutableListOf<MediaGroup?>()
             it.getShelves()?.forEach { if (it != null) addOrMerge(result, ShelfSectionMediaGroup(it, rowsOptions)) }
 

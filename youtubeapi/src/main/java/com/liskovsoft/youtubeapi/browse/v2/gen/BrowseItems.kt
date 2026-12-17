@@ -82,7 +82,8 @@ internal data class RichSectionRenderer(
 
 internal data class TvSurfaceContentRenderer(
     val content: Content?,
-    val continuation: ContinuationItem?
+    val continuation: ContinuationItem?,
+    val header: TvSurfaceHeader? // NEWTUBE(channel-header): a channel page's header
 ) {
     data class Content(
         val sectionListRenderer: ShelfListWrapper?,
