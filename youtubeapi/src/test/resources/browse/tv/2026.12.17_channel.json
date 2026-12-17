@@ -1,0 +1,723 @@
+{
+ "contents": {
+  "tvBrowseRenderer": {
+   "content": {
+    "tvSurfaceContentRenderer": {
+     "content": {
+      "sectionListRenderer": {
+       "contents": [
+        {
+         "shelfRenderer": {
+          "content": {
+           "horizontalListRenderer": {
+            "items": [
+             {
+              "tileRenderer": {
+               "style": "TILE_STYLE_YTLR_DEFAULT",
+               "header": {
+                "tileHeaderRenderer": {
+                 "thumbnail": {
+                  "thumbnails": [
+                   {
+                    "url": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg?sqp=-oaymwEVCMACELQBSFDyq4qpAwcVAACIQhgB&rs=AOn4CLD0cd2iVIPW4wKzuknQkgc8F3CKiA",
+                    "width": 320,
+                    "height": 180
+                   }
+                  ]
+                 },
+                 "thumbnailOverlays": [
+                  {
+                   "thumbnailOverlayTimeStatusRenderer": {
+                    "text": {
+                     "accessibility": {
+                      "accessibilityData": {
+                       "label": "33 minutes, 33 seconds"
+                      }
+                     },
+                     "simpleText": "33:33"
+                    },
+                    "style": "DEFAULT"
+                   }
+                  }
+                 ]
+                }
+               },
+               "metadata": {
+                "tileMetadataRenderer": {
+                 "title": {
+                  "simpleText": "Smartphone Awards 2026!"
+                 },
+                 "lines": [
+                  {
+                   "lineRenderer": {
+                    "items": [
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "simpleText": "Marques Brownlee"
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "simpleText": "   "
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "icon": {
+                        "iconType": "PLAY_ARROW_OUTLINED"
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "accessibility": {
+                         "accessibilityData": {
+                          "label": "2.1 million views"
+                         }
+                        },
+                        "simpleText": "2.1M"
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "simpleText": "   "
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "accessibility": {
+                         "accessibilityData": {
+                          "label": "17 hours ago"
+                         }
+                        },
+                        "simpleText": "17h ago"
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                }
+               },
+               "onSelectCommand": {
+                "clickTrackingParams": "CPIGEJQ1GAAiEwiw7O607NqYAxW8idEEHc-BDc4yBmctaGlnaFoYVUNCSnljc21kdXZZRUw4M1JfVTRKcmlRmgEGEPI4GKMMygEEipXd2g==",
+                "watchEndpoint": {
+                 "videoId": "FKPw0JcmFrE",
+                 "params": "0gYaEhgaBgoCZW4QASIGCgJlbhABKgYKAmVuEAE%3D",
+                 "watchEndpointSupportedOnesieConfig": {
+                  "html5PlaybackOnesieConfig": {
+                   "commonConfig": {
+                    "url": "https://rr1---sn-2op5q5-5m.googlevideo.com/initplayback?source=youtube&oeis=1&c=TVHTML5&oad=3200&ovd=3200&oaad=3200&oavd=3200&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=14a3f0d0972616b1&ip=0.0.0.0&mt=1797524128"
+                   }
+                  }
+                 }
+                }
+               },
+               "trackingParams": "CPIGEJQ1GAAiEwiw7O607NqYAxW8idEEHc-BDc5Asa2YuYma_NEU",
+               "contentId": "FKPw0JcmFrE",
+               "contentType": "TILE_CONTENT_TYPE_VIDEO",
+               "onLongPressCommand": {
+                "clickTrackingParams": "CPIGEJQ1GAAiEwiw7O607NqYAxW8idEEHc-BDc7KAQSKld3a",
+                "showMenuCommand": {
+                 "contentId": "FKPw0JcmFrE",
+                 "thumbnail": {
+                  "thumbnails": [
+                   {
+                    "url": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg?sqp=-oaymwEVCMACELQBSFDyq4qpAwcVAACIQhgB&rs=AOn4CLD0cd2iVIPW4wKzuknQkgc8F3CKiA",
+                    "width": 320,
+                    "height": 180
+                   }
+                  ]
+                 },
+                 "title": {
+                  "simpleText": "Smartphone Awards 2026!"
+                 },
+                 "subtitle": {
+                  "simpleText": "Marques Brownlee • @mkbhd"
+                 },
+                 "menu": {
+                  "menuRenderer": {
+                   "items": [
+                    {
+                     "menuNavigationItemRenderer": {
+                      "text": {
+                       "runs": [
+                        {
+                         "text": "Play"
+                        }
+                       ]
+                      },
+                      "navigationEndpoint": {
+                       "clickTrackingParams": "CPQGEJr8BRgAIhMIsOzutOzamAMVvInRBB3PgQ3OMgZnLWhpZ2haGFVDQkp5Y3NtZHV2WUVMODNSX1U0SnJpUZoBBhDyOBijDMoBBIqV3do=",
+                       "watchEndpoint": {
+                        "videoId": "FKPw0JcmFrE",
+                        "params": "0gYaEhgaBgoCZW4QASIGCgJlbhABKgYKAmVuEAE%3D",
+                        "watchEndpointSupportedOnesieConfig": {
+                         "html5PlaybackOnesieConfig": {
+                          "commonConfig": {
+                           "url": "https://rr1---sn-2op5q5-5m.googlevideo.com/initplayback?source=youtube&oeis=1&c=TVHTML5&oad=3200&ovd=3200&oaad=3200&oavd=3200&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=14a3f0d0972616b1&ip=0.0.0.0&mt=1797524128"
+                          }
+                         }
+                        }
+                       }
+                      },
+                      "trackingParams": "CPQGEJr8BRgAIhMIsOzutOzamAMVvInRBB3PgQ3O"
+                     }
+                    }
+                   ],
+                   "trackingParams": "CPMGEKc7IhMIsOzutOzamAMVvInRBB3PgQ3O",
+                   "accessibility": {
+                    "accessibilityData": {
+                     "label": "Action menu"
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             },
+             {
+              "tileRenderer": {
+               "style": "TILE_STYLE_YTLR_DEFAULT",
+               "header": {
+                "tileHeaderRenderer": {
+                 "thumbnail": {
+                  "thumbnails": [
+                   {
+                    "url": "https://i.ytimg.com/vi/dtp6b76pMak/hqdefault.jpg?sqp=-oaymwEVCMACELQBSFDyq4qpAwcVAACIQhgB&rs=AOn4CLApHc2dtEfaFY9y1-9BMBqHt-fIBg",
+                    "width": 320,
+                    "height": 180
+                   }
+                  ]
+                 },
+                 "thumbnailOverlays": [
+                  {
+                   "thumbnailOverlayTimeStatusRenderer": {
+                    "text": {
+                     "accessibility": {
+                      "accessibilityData": {
+                       "label": "37 minutes, 19 seconds"
+                      }
+                     },
+                     "simpleText": "37:19"
+                    },
+                    "style": "DEFAULT"
+                   }
+                  }
+                 ]
+                }
+               },
+               "metadata": {
+                "tileMetadataRenderer": {
+                 "title": {
+                  "simpleText": "Using Apple Vision Pro: What It’s Actually Like!"
+                 },
+                 "lines": [
+                  {
+                   "lineRenderer": {
+                    "items": [
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "simpleText": "Marques Brownlee"
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "simpleText": "   "
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "icon": {
+                        "iconType": "PLAY_ARROW_OUTLINED"
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "accessibility": {
+                         "accessibilityData": {
+                          "label": "29 million views"
+                         }
+                        },
+                        "simpleText": "29M"
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "simpleText": "   "
+                       }
+                      }
+                     },
+                     {
+                      "lineItemRenderer": {
+                       "text": {
+                        "accessibility": {
+                         "accessibilityData": {
+                          "label": "2 years ago"
+                         }
+                        },
+                        "simpleText": "2y ago"
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                }
+               },
+               "onSelectCommand": {
+                "clickTrackingParams": "CO8GEJQ1GAEiEwiw7O607NqYAxW8idEEHc-BDc4yBmctaGlnaFoYVUNCSnljc21kdXZZRUw4M1JfVTRKcmlRmgEGEPI4GKMMygEEipXd2g==",
+                "watchEndpoint": {
+                 "videoId": "dtp6b76pMak",
+                 "params": "0gYaEhgaBgoCZW4QASIGCgJlbhABKgYKAmVuEAE%3D",
+                 "watchEndpointSupportedOnesieConfig": {
+                  "html5PlaybackOnesieConfig": {
+                   "commonConfig": {
+                    "url": "https://rr4---sn-2op5q5-5n.googlevideo.com/initplayback?source=youtube&oeis=1&c=TVHTML5&oad=3200&ovd=3200&oaad=3200&oavd=3200&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=76da7a6fbea931a9&ip=0.0.0.0&mt=1797524128"
+                   }
+                  }
+                 }
+                }
+               },
+               "onFocusCommand": {
+                "showHintCommand": {
+                 "shouldShowHint": true
+                }
+               },
+               "trackingParams": "CO8GEJQ1GAEiEwiw7O607NqYAxW8idEEHc-BDc5AqeOk9fvNnu12",
+               "contentId": "dtp6b76pMak",
+               "contentType": "TILE_CONTENT_TYPE_VIDEO",
+               "onLongPressCommand": {
+                "clickTrackingParams": "CO8GEJQ1GAEiEwiw7O607NqYAxW8idEEHc-BDc7KAQSKld3a",
+                "showMenuCommand": {
+                 "contentId": "dtp6b76pMak",
+                 "thumbnail": {
+                  "thumbnails": [
+                   {
+                    "url": "https://i.ytimg.com/vi/dtp6b76pMak/hqdefault.jpg?sqp=-oaymwEVCMACELQBSFDyq4qpAwcVAACIQhgB&rs=AOn4CLApHc2dtEfaFY9y1-9BMBqHt-fIBg",
+                    "width": 320,
+                    "height": 180
+                   }
+                  ]
+                 },
+                 "title": {
+                  "simpleText": "Using Apple Vision Pro: What It’s Actually Like!"
+                 },
+                 "subtitle": {
+                  "simpleText": "Marques Brownlee • @mkbhd"
+                 },
+                 "menu": {
+                  "menuRenderer": {
+                   "items": [
+                    {
+                     "menuNavigationItemRenderer": {
+                      "text": {
+                       "runs": [
+                        {
+                         "text": "Play"
+                        }
+                       ]
+                      },
+                      "navigationEndpoint": {
+                       "clickTrackingParams": "CPEGEJr8BRgAIhMIsOzutOzamAMVvInRBB3PgQ3OMgZnLWhpZ2haGFVDQkp5Y3NtZHV2WUVMODNSX1U0SnJpUZoBBhDyOBijDMoBBIqV3do=",
+                       "watchEndpoint": {
+                        "videoId": "dtp6b76pMak",
+                        "params": "0gYaEhgaBgoCZW4QASIGCgJlbhABKgYKAmVuEAE%3D",
+                        "playerParams": "0gcJCeIIAYcqIYzv",
+                        "watchEndpointSupportedOnesieConfig": {
+                         "html5PlaybackOnesieConfig": {
+                          "commonConfig": {
+                           "url": "https://rr4---sn-2op5q5-5n.googlevideo.com/initplayback?source=youtube&oeis=1&c=TVHTML5&oad=3200&ovd=3200&oaad=3200&oavd=3200&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=76da7a6fbea931a9&ip=0.0.0.0&mt=1797524128"
+                          }
+                         }
+                        }
+                       }
+                      },
+                      "trackingParams": "CPEGEJr8BRgAIhMIsOzutOzamAMVvInRBB3PgQ3O"
+                     }
+                    }
+                   ],
+                   "trackingParams": "CPAGEKc7IhMIsOzutOzamAMVvInRBB3PgQ3O",
+                   "accessibility": {
+                    "accessibilityData": {
+                     "label": "Action menu"
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            ],
+            "trackingParams": "CKwGEMY5IhMIsOzutOzamAMVvInRBB3PgQ3O",
+            "visibleItemCount": 4
+           }
+          },
+          "trackingParams": "CKsGENwcGAAiEwiw7O607NqYAxW8idEEHc-BDc4=",
+          "headerRenderer": {
+           "shelfHeaderRenderer": {
+            "avatarLockup": {
+             "avatarLockupRenderer": {
+              "title": {
+               "runs": [
+                {
+                 "text": "For You"
+                }
+               ]
+              },
+              "size": "AVATAR_LOCKUP_SIZE_SMALL"
+             }
+            }
+           }
+          }
+         }
+        }
+       ],
+       "trackingParams": "CAoQui8iEwiw7O607NqYAxW8idEEHc-BDc4="
+      }
+     },
+     "header": {
+      "channelHeaderRenderer": {
+       "backgroundImage": {
+        "thumbnails": [
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w320-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "width": 320,
+          "height": 180
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w854-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "width": 854,
+          "height": 480
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w1280-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "width": 1280,
+          "height": 720
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w1920-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "width": 1920,
+          "height": 1080
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "width": 2120,
+          "height": 1192
+         }
+        ]
+       },
+       "avatar": {
+        "thumbnails": [
+         {
+          "url": "https://yt3.googleusercontent.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s72-c-k-c0x00ffffff-no-rj",
+          "width": 72,
+          "height": 72
+         }
+        ]
+       },
+       "title": {
+        "simpleText": "Marques Brownlee"
+       },
+       "subtitle": {
+        "lineRenderer": {
+         "items": [
+          {
+           "lineItemRenderer": {
+            "text": {
+             "runs": [
+              {
+               "text": "@mkbhd",
+               "textColor": 4294967295
+              }
+             ]
+            }
+           }
+          },
+          {
+           "lineItemRenderer": {
+            "text": {
+             "simpleText": "•"
+            }
+           }
+          },
+          {
+           "lineItemRenderer": {
+            "text": {
+             "accessibility": {
+              "accessibilityData": {
+               "label": "21.5 million subscribers"
+              }
+             },
+             "simpleText": "21.5M subscribers"
+            }
+           }
+          }
+         ]
+        }
+       },
+       "buttons": [
+        {
+         "buttonRenderer": {
+          "isDisabled": false,
+          "text": {
+           "runs": [
+            {
+             "text": "Play mix"
+            }
+           ]
+          },
+          "icon": {
+           "iconType": "MIX"
+          },
+          "navigationEndpoint": {
+           "clickTrackingParams": "CAkQ3MoMGAAiEwiw7O607NqYAxW8idEEHc-BDc7KAQSKld3a",
+           "watchEndpoint": {
+            "videoId": "FKPw0JcmFrE",
+            "params": "KgtGS1B3MEpjbUZyRSoLZHRwNmI3NnBNYWsqCzhyZWFKRzd6LWlzKgtadnFZTlNuc0lEWSoLWHhPaDEyVWhnMDgqC0hjMGFxT0VVMnc4KgtkZFRWMTJoRXJUYyoLTlhwZHlBV0xEYXMqC05fWm1IWUY2LXhNKgstQndVeVRyVTlmbyoLMUtFdHhUUVV6eFkqC08wY3M4YUlYZ2tjKgtqMzFkbW9kWi01YyoLWXZfUzdLck9sZmsqC21mbWRYUFQ3bkFNKgtfOXBySDdORm1MSSoLRm1tVUFoRTZNeFUqC1NkTFNoT0N2VmVNKgtlWGEybmRobWF0SSoLelBBWTJWeGZGQmsqC1dlMlpEMC1JWFBNKgtpR1lwajJnRnU5USoLOEZwUFNNSUI0dUEqC2NjNUM4aFJibEJZMgdVcCBuZXh0gAMB",
+            "watchEndpointSupportedOnesieConfig": {
+             "html5PlaybackOnesieConfig": {
+              "commonConfig": {
+               "url": "https://rr1---sn-2op5q5-5m.googlevideo.com/initplayback?source=youtube&oeis=1&c=TVHTML5&oad=3200&ovd=3200&oaad=3200&oavd=3200&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=14a3f0d0972616b1&ip=0.0.0.0&mt=1797524128"
+              }
+             }
+            }
+           }
+          },
+          "trackingParams": "CAkQ3MoMGAAiEwiw7O607NqYAxW8idEEHc-BDc4=",
+          "onFocusCommand": {
+           "clickTrackingParams": "CAkQ3MoMGAAiEwiw7O607NqYAxW8idEEHc-BDc7KAQSKld3a",
+           "startInlinePlaybackCommand": {
+            "muted": false,
+            "delayMs": 3000,
+            "playbackEndpoint": {
+             "clickTrackingParams": "CAkQ3MoMGAAiEwiw7O607NqYAxW8idEEHc-BDc7KAQSKld3a",
+             "watchEndpoint": {
+              "videoId": "FKPw0JcmFrE",
+              "params": "KgtGS1B3MEpjbUZyRSoLZHRwNmI3NnBNYWsqCzhyZWFKRzd6LWlzKgtadnFZTlNuc0lEWSoLWHhPaDEyVWhnMDgqC0hjMGFxT0VVMnc4KgtkZFRWMTJoRXJUYyoLTlhwZHlBV0xEYXMqC05fWm1IWUY2LXhNKgstQndVeVRyVTlmbyoLMUtFdHhUUVV6eFkqC08wY3M4YUlYZ2tjKgtqMzFkbW9kWi01YyoLWXZfUzdLck9sZmsqC21mbWRYUFQ3bkFNKgtfOXBySDdORm1MSSoLRm1tVUFoRTZNeFUqC1NkTFNoT0N2VmVNKgtlWGEybmRobWF0SSoLelBBWTJWeGZGQmsqC1dlMlpEMC1JWFBNKgtpR1lwajJnRnU5USoLOEZwUFNNSUI0dUEqC2NjNUM4aFJibEJZMgdVcCBuZXh0gAMB",
+              "playerParams": "ogYVAfBtLSt6wScbOMlth3PrzRXhILNo-AcB",
+              "watchEndpointSupportedOnesieConfig": {
+               "html5PlaybackOnesieConfig": {
+                "commonConfig": {
+                 "url": "https://rr1---sn-2op5q5-5m.googlevideo.com/initplayback?source=youtube&oeis=1&c=TVHTML5&oad=3200&ovd=3200&oaad=3200&oavd=3200&ocs=700&oewis=1&oputc=1&epbp=1&msp=1&odepv=1&id=14a3f0d0972616b1&ip=0.0.0.0&mt=1797524128"
+                }
+               }
+              }
+             }
+            },
+            "blockAdoption": false
+           }
+          }
+         }
+        },
+        {
+         "subscribeButtonRenderer": {
+          "buttonText": {
+           "runs": [
+            {
+             "text": "Subscribe"
+            }
+           ]
+          },
+          "subscribed": false,
+          "enabled": true,
+          "type": "FREE",
+          "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+          "showPreferences": false,
+          "subscribedButtonText": {
+           "runs": [
+            {
+             "text": "Subscribed"
+            }
+           ]
+          },
+          "unsubscribedButtonText": {
+           "runs": [
+            {
+             "text": "Subscribe"
+            }
+           ]
+          },
+          "trackingParams": "CAgQmysYASITCLDs7rTs2pgDFbyJ0QQdz4ENzijyODIJY2hhbm5lbHM0",
+          "unsubscribeButtonText": {
+           "runs": [
+            {
+             "text": "Unsubscribe"
+            }
+           ]
+          },
+          "serviceEndpoints": [
+           {
+            "authDeterminedCommand": {
+             "authenticatedCommand": {
+              "clickTrackingParams": "CAgQmysYASITCLDs7rTs2pgDFbyJ0QQdz4ENzijyODIJY2hhbm5lbHM0ygEEipXd2g==",
+              "subscribeEndpoint": {
+               "channelIds": [
+                "UCBJycsmduvYEL83R_U4JriQ"
+               ],
+               "params": "EgIIAhgAKiDSoN25ARoSGFVDQkp5Y3NtZHV2WUVMODNSX1U0SnJpUQ%3D%3D"
+              }
+             },
+             "unauthenticatedCommand": {
+              "clickTrackingParams": "CAgQmysYASITCLDs7rTs2pgDFbyJ0QQdz4ENzsoBBIqV3do=",
+              "authRequiredCommand": {
+               "identityActionContext": {
+                "eventTrigger": "ACCOUNT_EVENT_TRIGGER_SUBSCRIBE",
+                "nextEndpoint": {
+                 "clickTrackingParams": "CAgQmysYASITCLDs7rTs2pgDFbyJ0QQdz4ENzsoBBIqV3do=",
+                 "commandExecutorCommand": {
+                  "commands": [
+                   {
+                    "clickTrackingParams": "CAgQmysYASITCLDs7rTs2pgDFbyJ0QQdz4ENzsoBBIqV3do=",
+                    "signalAction": {
+                     "signal": "CLOSE_POPUP"
+                    }
+                   },
+                   {
+                    "clickTrackingParams": "CAgQmysYASITCLDs7rTs2pgDFbyJ0QQdz4ENzijyODIJY2hhbm5lbHM0ygEEipXd2g==",
+                    "subscribeEndpoint": {
+                     "channelIds": [
+                      "UCBJycsmduvYEL83R_U4JriQ"
+                     ],
+                     "params": "EgIIAhgAKiDSoN25ARoSGFVDQkp5Y3NtZHV2WUVMODNSX1U0SnJpUQ%3D%3D"
+                    }
+                   }
+                  ]
+                 }
+                }
+               }
+              }
+             }
+            }
+           },
+           {
+            "clickTrackingParams": "CAgQmysYASITCLDs7rTs2pgDFbyJ0QQdz4ENzijyODIJY2hhbm5lbHM0ygEEipXd2g==",
+            "unsubscribeEndpoint": {
+             "channelIds": [
+              "UCBJycsmduvYEL83R_U4JriQ"
+             ],
+             "params": "CgIIAhgA"
+            }
+           }
+          ],
+          "subscribedEntityKey": "EhhVQ0JKeWNzbWR1dllFTDgzUl9VNEpyaVEgMygB"
+         }
+        }
+       ],
+       "selectableDescription": {
+        "selectableTextRenderer": {
+         "compactDescription": {
+          "runs": [
+           {
+            "text": "MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality!"
+           },
+           {
+            "text": " ...more"
+           }
+          ]
+         },
+         "onSelectCommand": {
+          "clickTrackingParams": "CAUQlKcMIhMIsOzutOzamAMVvInRBB3PgQ3OygEEipXd2g==",
+          "showEngagementPanelEndpoint": {
+           "engagementPanel": {
+            "engagementPanelSectionListRenderer": {
+             "header": {
+              "engagementPanelTitleHeaderRenderer": {
+               "title": {
+                "simpleText": "Description"
+               },
+               "trackingParams": "CAYQ040EIhMIsOzutOzamAMVvInRBB3PgQ3O"
+              }
+             },
+             "content": {
+              "aboutChannelViewModel": {
+               "description": "MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality!\n\nbusiness@MKBHD.com\n\nNYC",
+               "additionalInfoLabel": {
+                "content": "More info"
+               },
+               "infoRows": [
+                {
+                 "label": "United States",
+                 "icon": {
+                  "iconType": "PRIVACY_PUBLIC"
+                 }
+                },
+                {
+                 "label": "Joined Mar 21, 2008",
+                 "icon": {
+                  "iconType": "INFO_OUTLINE"
+                 }
+                },
+                {
+                 "label": "21.5M subscribers",
+                 "icon": {
+                  "iconType": "PERSON_RADAR"
+                 }
+                },
+                {
+                 "label": "1,874 videos",
+                 "icon": {
+                  "iconType": "MY_VIDEOS"
+                 }
+                },
+                {
+                 "label": "5,961,179,313 views",
+                 "icon": {
+                  "iconType": "TRENDING_UP"
+                 }
+                }
+               ],
+               "rendererContext": {
+                "loggingContext": {
+                 "loggingDirectives": {
+                  "trackingParams": "CAcQo4sSIhMIsOzutOzamAMVvInRBB3PgQ3O"
+                 }
+                }
+               }
+              }
+             },
+             "backgroundScrimStyle": "ENGAGEMENT_PANEL_BACKGROUND_SCRIM_STYLE_DEFAULT"
+            }
+           },
+           "identifier": {
+            "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+            "tag": "detailed-description-ep-identifier"
+           }
+          }
+         },
+         "loggingDirectives": {
+          "trackingParams": "CAUQlKcMIhMIsOzutOzamAMVvInRBB3PgQ3O",
+          "gestures": {
+           "types": "2"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

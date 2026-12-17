@@ -41,6 +41,12 @@ public interface ContentService {
      * anonymous request. Null when the menu has no channel. Blocking; throws on a network failure.
      */
     String getChannelIdFromMenu(com.liskovsoft.mediaserviceinterfaces.data.FeedbackEndpoint menu);
+    /**
+     * NEWTUBE(channel-header): the header of the channel page {@link #getChannelObserve} loaded last
+     * for this channel, with no request of its own. Null before one loaded, or when the response had
+     * none (a playlist-like channel, or YouTube changed it).
+     */
+    com.liskovsoft.mediaserviceinterfaces.data.ChannelHeader getChannelHeader(String channelId);
     MediaGroup getGroup(MediaItem mediaItem);
     MediaGroup getChannelSearch(String channelId, String query);
     /**
@@ -78,6 +84,16 @@ public interface ContentService {
     Observable<List<MediaGroup>> getChannelObserve(MediaItem item);
     Observable<List<MediaGroup>> getChannelSortingOptionsObserve(String channelId);
     Observable<List<MediaGroup>> getChannelSortingOptionsObserve(MediaItem item);
+    /**
+     * NEWTUBE(channel-header): the sort chips (Latest, Popular, Oldest) of the channel's Live tab;
+     * {@link #continueGroupObserve} on one loads the tab in that order.
+     */
+    Observable<List<MediaGroup>> getChannelLiveSortingOptionsObserve(String channelId);
+    /**
+     * NEWTUBE(channel-header): the links of the channel's About panel, from one small anonymous
+     * request. Empty when it lists none.
+     */
+    Observable<List<com.liskovsoft.mediaserviceinterfaces.data.ChannelLink>> getChannelLinksObserve(String channelId);
     Observable<MediaGroup> getChannelSearchObserve(String channelId, String query);
     Observable<List<MediaGroup>> getPlaylistRowsObserve();
     Observable<MediaGroup> getPlaylistsObserve();

@@ -19,6 +19,15 @@ internal interface BrowseApi {
     @POST("https://www.youtube.com/youtubei/v1/browse")
     fun getBrowseResult(@Body browseQuery: String?): Call<BrowseResult?>
 
+    /** NEWTUBE(channel-header): a response read as a JSON tree (see ChannelLinksParser). */
+    @Headers(
+        "Content-Type: application/json",
+        "User-Agent: " + DefaultHeaders.USER_AGENT_WEB,
+        "Referer: https://www.youtube.com/"
+    )
+    @POST("https://www.youtube.com/youtubei/v1/browse")
+    fun getBrowseResultJson(@Body browseQuery: String?): Call<com.google.gson.JsonObject?>
+
     @Headers(
         "Content-Type: application/json",
         "User-Agent: " + DefaultHeaders.USER_AGENT_MOBILE_WEB,

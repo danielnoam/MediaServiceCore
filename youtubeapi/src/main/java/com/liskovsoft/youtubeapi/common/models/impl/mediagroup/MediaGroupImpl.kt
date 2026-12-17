@@ -90,6 +90,10 @@ internal data class ShelfSectionMediaGroup(
     override fun getItemWrappersInt(): List<ItemWrapper?>? = shelf.getItems()
     override fun getNextPageKeyInt(): String? = shelf.getContinuationToken()
     override fun getTitleInt(): String? = shelf.getTitle()
+    // NEWTUBE(channel-header): the tab a channel section opens ("EgZ2aWRlb3M..." = videos), which the
+    // phone reads to put the sort chips on the Videos and Live tabs. Params only, no channel id: a
+    // channel id would send a group without a next page down continueTabWeb.
+    override fun getParamsInt(): String? = shelf.shelfRenderer?.endpoint?.getParams()
 }
 
 internal data class ItemSectionMediaGroup(
